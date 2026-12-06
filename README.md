@@ -22,7 +22,7 @@ I'm Mohsin Naseer, an Android engineer based in **Pakistan** specializing in hig
 
 - 📧 **Email:** [mohsinnaseerwork@gmail.com](mailto:mohsinnaseerwork@gmail.com)
 - 💼 **Upwork:** [Hire Me on Upwork](https://www.upwork.com/freelancers/~01cfff84c1b648428a)
-- 🔗 **LinkedIn:** [Mohsin Naseer](https://www.linkedin.com/in/mohsin-naseer-ba03621a1/)
+- 🔗 **LinkedIn:** [Mohsin Naseer](https://www.linkedin.com/in/mohsinnaseerappdeveloper/)
 - 📸 **Instagram:** [@_mohsinaseer_](https://www.instagram.com/_mohsinaseer_/)
 - 𝕏 **X (Twitter):** [@MohsinN83936566](https://x.com/MohsinN83936566)
 
